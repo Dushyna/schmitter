@@ -1,15 +1,11 @@
 import {legacy_createStore as createStore} from "redux";
-import {shmitterReducer} from "../reducers/shmitterReducer.js";
+import {combineReducers} from "redux";
+import {userReducer} from "../reducers/userReducer.js";
+import {statsReducer} from "../reducers/statsReducer.js";
 
-const initialState = {
-    user: {
-        name: 'Monstr',
-        avatar: 'https://gravatar.com/avatar/000?d=identicon'
-    },
-    stats: {
-        followers: 0,
-        following: 0
+const rootReducer = combineReducers({
+    user: userReducer,
+    stats: statsReducer,
+});
 
-    }
-}
-export const store = createStore(shmitterReducer, initialState)
+export const store = createStore(rootReducer)
