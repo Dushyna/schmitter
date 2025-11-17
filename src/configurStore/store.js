@@ -3,7 +3,7 @@ import {rootReducer} from "../reducers/rootReduser.js";
 
 const initialState = {
     user: {
-        name: 'Monstr',
+        name: 'Boss',
         avatar: 'https://gravatar.com/avatar/000?d=identicon'
     },
     stats: {

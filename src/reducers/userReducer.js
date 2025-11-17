@@ -1,3 +1,8 @@
+const defaultState = {
+    name: 'Monstr',
+    avatar: 'https://gravatar.com/avatar/000?d=identicon'
+
+}
 /*
 type State= {
            name:string,
@@ -6,13 +11,14 @@ type State= {
 
 import {CHANGE_AVATAR, CHANGE_NAME} from "../actions/userAction.js";
 
-export const userReducer = (state, action) => {
+export const userReducer = (state = defaultState, action) => {
     switch (action.type) {
         case CHANGE_AVATAR:
-            return {...state,  avatar: action.payload || state.avatar}
+            return {...state, avatar: action.payload || state.avatar}
         case CHANGE_NAME:
             return {...state, name: action.payload || state.name}
         default:
             return state
 
-    }}
+    }
+}
