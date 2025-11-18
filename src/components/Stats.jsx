@@ -15,17 +15,17 @@ const Stats = () => {
             </div>
             <div className={"stats"}>
                 <div
-                    onClick={() => dispatch(changeStats({statsType: FOLLOWERS, sum: 1}))}
+                    onClick={() => dispatch(changeStats(FOLLOWERS, 1))}
                     onContextMenu={e => {
                         e.preventDefault();
-                        dispatch(changeStats({statsType: FOLLOWERS, sum: -1}))
+                        dispatch(changeStats(FOLLOWERS, -1))
                     }}
                 >Followers: {followers}</div>
                 <div
-                    onClick={() => dispatch(changeStats({statsType: FOLLOWING, sum: 1}))}
+                    onClick={() => dispatch(changeStats(FOLLOWING, 1))}
                     onContextMenu={e => {
                         e.preventDefault();
-                        dispatch(changeStats({statsType: FOLLOWING, sum: -1}))
+                        dispatch(changeStats(FOLLOWING, -1))
                     }}
 
                 >Following: {following}</div>
